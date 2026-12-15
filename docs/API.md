@@ -1,6 +1,6 @@
 # REST API reference
 
-Base URL: `http://localhost:3000/api` (local) or `https://<your-service>.onrender.com/api`.
+Base URL: `http://localhost:3000/api` (local) or `https://stockflow-7eek.onrender.com/api` (deployed).
 
 - All requests and responses use `application/json` (except the CSV export).
 - Authentication: `Authorization: Bearer <JWT>` header. Tokens are obtained from `/auth/register` or `/auth/login` and expire after `JWT_EXPIRES_IN` (default 8 h).

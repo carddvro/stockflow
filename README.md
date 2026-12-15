@@ -3,6 +3,8 @@
 Full-stack web application for managing products, suppliers, stock levels and sales of a small business.
 Built for the **UDE5007CM Web Development** coursework.
 
+**Live application:** https://stockflow-7eek.onrender.com (Render free plan: the first request after 15 minutes of inactivity takes about a minute while the service wakes up).
+
 | Layer      | Technology                                                                 |
 |------------|----------------------------------------------------------------------------|
 | Frontend   | HTML5, Bootstrap 5.3, vanilla JavaScript (fetch API), Chart.js            |
@@ -28,8 +30,8 @@ Built for the **UDE5007CM Web Development** coursework.
 Requires only [Docker Desktop](https://www.docker.com/products/docker-desktop/).
 
 ```bash
-git clone https://github.com/carddvro/stockflow-inventory-management.git
-cd stockflow-inventory-management
+git clone https://github.com/carddvro/stockflow.git
+cd stockflow
 docker compose up --build
 ```
 
